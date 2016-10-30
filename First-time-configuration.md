@@ -129,7 +129,18 @@ Driver 373.06 is the latest driver version that has the K520 included in the dev
 
 Before creating an AMI, Amazon recommends deleting temporary files, defragmenting your hard drive, and zeroing out free space to reduce start times. Reducing the size of your snapshot could also keep you in the free tier if you're in your first AWS year, and keeping free space high means you won't run into the remote install free space limitation mentioned above.
 
-This step is pretty time consuming and you can come back and do this at any time, so it's a good idea to wait until you're confident your image is in a good baseline state before you do this step.
+This step is pretty time consuming and you can come back and do this at any time, so it's a good idea to wait until you're confident your image is in a good baseline state before you do this step. 
+
+Due to the amount of change, there's a good chance that the `snapshot` command will time out while waiting for the AMI:
+
+```
+Waiting for AMI to be created...
+
+Waiter ImageAvailable failed: Max attempts exceeded
+AMI never finished being created!
+```
+
+That won't stop the AMI from being created, simply watch the snapshot progress and AMI process from the AWS Console (EC2 > ELASTIC BLOCK STORE > Snapshots and EC2 > IMAGES > AMIs).
 
 ### Free Space
 

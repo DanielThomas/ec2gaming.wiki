@@ -46,9 +46,7 @@ Gaming on EC2 will use the following resources, all of which have some cost. You
 
 | Resource      | Costs           |
 | ------------- |-------------|
-| Spot instance      | Per hour, up to a maximum of your bid. You're billed for full hours, even if you stop the instance part way through an hour. If the instance is terminated because your bid is exceeded, you're not charged.
-
-Make sure you stop your instance when you're done! |
+| Spot instance      | Per hour, up to a maximum of your bid. You're billed for full hours, even if you stop the instance part way through an hour. If the instance is terminated because your bid is exceeded, you're not charged. Make sure you `stop` when you're done! |
 | Bandwidth      | Will likely exceed your instance costs when gaming |
 | EBS snapshot | Ongoing cost |
 | S3 | Ongoing cost for your Documents folder, and the requests to keep it synchronized |

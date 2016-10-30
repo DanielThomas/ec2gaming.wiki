@@ -13,7 +13,7 @@ From a terminal:
 - Install required components using Homebrew:
 
     ```
-    brew install awscli jq
+    brew install awscli jq coreutils
     brew cask install steam tunnelblick
     ```
 

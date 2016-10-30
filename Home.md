@@ -1,3 +1,5 @@
+# Usage
+
 When you run `ec2gaming start` the scripts:
 
 - Bootstrap an instance from the public ec2gaming AMI, including creating security groups
@@ -46,3 +48,26 @@ The `ec2gaming` launcher provides helpful commands to ease starting a gaming ses
     vpnup
 
     For help, go to https://www.reddit.com/r/cloudygamer/
+
+## EC2 Spot Instances
+
+Keep in mind that everything runs on Spot instances, so your instance can be terminated at any time the price outpaces your bid, so:
+
+- Consider running your first-time setup in the evening, where demand is low; or in a region with lower demand, and then copy the AMI using the AWS Console to your preferred gaming region
+- Temporarily increasing the `SPOT_PRICE_BUFFER` setting to increase your bid over the current minimum spot bid
+- Snapshot after each significant step
+
+## AWS resources and costs
+
+Gaming on EC2 will use the following resources, all of which have some cost. You should:
+
+- Read the AWS cost information for each of these resources yourself. If you're in your first year with AWS, both EBS snapshots and S3 puts/gets have some free tier allowance
+- Be aware that there are ongoing costs even when you're not gaming
+- Watch your billing information in the AWS Console and set up billing alerts if you're concerned about capping your spend
+
+| Resource      | Costs           |
+| ------------- |-------------|
+| Spot instance      | Per hour, up to a maximum of your bid. You're billed for full hours, even if you stop the instance part way through an hour. If the instance is terminated because your bid is exceeded, you're not charged. Make sure you `stop` when you're done! |
+| Bandwidth      | Will likely exceed your instance costs when gaming |
+| EBS snapshot | Ongoing cost |
+| S3 | Ongoing cost for your Documents folder, and the requests to keep it synchronized |

@@ -142,13 +142,6 @@ On your Mac, go to Steam Home-Streaming settings and:
     - Ensure that 'Enable hardware decoding' is enabled
     - Optionally limit the resolution
 
-# Gaming!
-
-- Run `ec2gaming start`. The instance, VPN and Steam will automatically start
-- Wait for the notification that the remote gaming host is available for home streaming
-- Enjoy!
-- When you're done, run `ec2gaming stop`
-
 # Periodic maintenance
 
 Because we treat the AMI as immutable, you'll want to periodically update Steam, run Windows Update etc. and re-snapshot and replace your AMI using the `ec2gaming snapshot` command.

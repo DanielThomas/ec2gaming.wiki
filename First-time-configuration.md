@@ -97,7 +97,7 @@ Driver 373.06 is the latest driver version that has the K520 included in the dev
 ```
 {*}S 1024x640x16,32 1280x720x16,32 1280x800x16,32 1440x900x16,32 1680x1050x16,32 1920x1080x16,32 1920x1200x16,32 2880x1800x16,32=1;
 ```
-- Restart Windows and attach a VNC session (`ec2gaming vnc`)
+- Restart Windows and attach the VPN (`ec2gaming vpnup`) and then a VNC session (`ec2gaming vnc`)
 - Right-click the desktop, select Screen resolution and select the highest available resolution
 
 ## Image cleanup
